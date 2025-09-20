@@ -1,0 +1,11 @@
+cc_binary(
+	name="main",
+	srcs=["main.cc"],
+	deps=[
+	"//src/list/linked_list:linked_list-lib",
+	"//src/tree/binary_search_tree:binary_search_tree-lib",
+	"//src/tree/binary_tree:binary_tree-lib",
+	"//src/graph:graph-lib",
+	],
+	copts=["-Isrc"]
+);
